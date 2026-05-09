@@ -12,7 +12,7 @@ class Productos extends Controller
      */
     public function index()
     {
-        $productos = Producto::paginate(2);
+        $productos = Producto::paginate(10);
         return view("crud.index", compact("productos"));
     }
 
